@@ -3,6 +3,10 @@ function second(arr) {
   debugger;
   let firstLargest = -Infinity;
   let secondLargest = -Infinity;
+  if (arr.length < 2) {
+    return -1;
+  }
+
   for (let i = 0; i < arr.length; i++) {
     if (arr[i] > firstLargest) {
       secondLargest = firstLargest;
